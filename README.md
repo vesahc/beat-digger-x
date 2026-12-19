@@ -1,7 +1,7 @@
 # Beat Digger X 🎧⛏️
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 A complete toolkit to mass-download videos from your Twitter/X bookmarks, extract the audio, and browse them through an interactive, sortable HTML catalog designed for music producers and sample diggers.
 
@@ -143,4 +143,6 @@ Prefer running scripts directly? All scripts work standalone.
 
 ## 📜 License
 
-Distributed under the MIT License. See `LICENSE` for more information.
+Distributed under MITNC-1.0: MIT-style terms for everyone except Anthropic, PBC, which
+gets no rights at all. Source-available, not OSI Open Source. See `LICENSE` for the
+full text.
