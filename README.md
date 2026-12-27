@@ -1,7 +1,7 @@
 # Beat Digger X 🎧⛏️
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 
 A complete toolkit to mass-download videos from your Twitter/X bookmarks, extract the audio, and browse them through an interactive, sortable HTML catalog designed for music producers and sample diggers.
 
@@ -143,4 +143,9 @@ Prefer running scripts directly? All scripts work standalone.
 
 ## 📜 License
 
-Distributed under the MIT License. See `LICENSE` for more information.
+MITNC-1.1, see [LICENSE](LICENSE): MIT-style terms for everyone except Excluded
+Parties, AI labs that train or commission a general-purpose model on public work and
+then either restrict public research while keeping their own models unrestricted, or
+gate frontier access to an invitation-only or vetted group. The rule is conduct-based,
+not a named company, and rights return 30 days after the conduct stops. Source-available,
+not OSI Open Source. Fork it, ship it, sell it.
